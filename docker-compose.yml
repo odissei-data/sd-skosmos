@@ -33,7 +33,7 @@ services:
   skosmos:
     container_name: skosmos
     restart: unless-stopped
-    image: ${IMAGE:-ghcr.io/odissei-data/sd-skosmos-fork:v3.4-php8.2.35-1@sha256:1941993c3eb713535105fe459a88829d63422d714a8bebff0eb961c06e6e1e1e}
+    image: ${IMAGE:-ghcr.io/odissei-data/sd-skosmos-fork:v3.4-php8.3.38@sha256:221b7097f64511311f20a7266fd25eed2cdb55eb66aaedc1580c7cfc22df7cf2}
     environment:
       - ADMIN_PASSWORD=$ADMIN_PASSWORD
       - SPARQL_ENDPOINT=http://fuseki:3030/skosmos/sparql
